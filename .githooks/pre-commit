@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Repo HERKESE ACIK: veri/cikti dosyalarinin commit edilmesini engeller.
+# Etkinlestirme: git config core.hooksPath .githooks   (scripts/server_setup.sh bunu yapar)
+bad=$(git diff --cached --name-only --diff-filter=ACMR | grep -iE '(^|/)(data|runs|outputs)/|\.(csv|xlsx|xls|xlsm|pdf|zip|parquet|feather|pkl|joblib|npz)$' | grep -vE '^data/README\.md$' || true)
+if [ -n "$bad" ]; then
+  echo "COMMIT ENGELLENDI: veri/cikti dosyasi tespit edildi (repo public!):"
+  echo "$bad"
+  echo "Bu dosyalari commit etmeyin. Ayrintilar: CLAUDE.md bolum 0."
+  exit 1
+fi

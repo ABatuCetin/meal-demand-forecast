@@ -1,0 +1,49 @@
+# ============================================================
+# VERI ASLA GIT'E GIRMEZ (yarisma verisi ucuncu kisilerle paylasilamaz; KVKK/uyelik kosullari)
+# Veri sunucuya scp/rsync ile ELLE aktarilir. Bkz. data/README.md
+# ============================================================
+data/*
+!data/README.md
+
+# Tum tablo/dokuman turleri (yanlislikla baska klasore konmus olsa bile)
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+*.pdf
+*.zip
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.npz
+*.json.gz
+
+# Kosu ciktilari (tahminler gercek gunluk degerleri icerir) ve tahmin dosyalari
+runs/
+outputs/
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Gizli bilgiler / yerel ayarlar
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+.claude/settings.local.json
+
+# Isletim sistemi / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
