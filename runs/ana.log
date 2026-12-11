@@ -1,0 +1,163 @@
+80 gorev kaldi, n_jobs=1 -> runs/ana
+m02_persistence_dow ogle gap=3: 69 hafta, 1s
+tamam: ('m02_persistence_dow', 'ogle', 3, 328)
+m02_persistence_dow aksam gap=3: 69 hafta, 1s
+tamam: ('m02_persistence_dow', 'aksam', 3, 329)
+m01_analog_seasonal ogle gap=3: 69 hafta, 2s
+tamam: ('m01_analog_seasonal', 'ogle', 3, 328)
+m01_analog_seasonal aksam gap=3: 69 hafta, 2s
+tamam: ('m01_analog_seasonal', 'aksam', 3, 329)
+m20_ets_level_dow ogle gap=3: 69 hafta, 4s
+tamam: ('m20_ets_level_dow', 'ogle', 3, 328)
+m20_ets_level_dow aksam gap=3: 69 hafta, 4s
+tamam: ('m20_ets_level_dow', 'aksam', 3, 329)
+m03_ridge_ratio ogle gap=3: 69 hafta, 4s
+tamam: ('m03_ridge_ratio', 'ogle', 3, 328)
+m03_ridge_ratio aksam gap=3: 69 hafta, 4s
+tamam: ('m03_ridge_ratio', 'aksam', 3, 329)
+m14_ridge_targetweek_weighted ogle gap=3: 69 hafta, 5s
+tamam: ('m14_ridge_targetweek_weighted', 'ogle', 3, 328)
+m14_ridge_targetweek_weighted aksam gap=3: 69 hafta, 5s
+tamam: ('m14_ridge_targetweek_weighted', 'aksam', 3, 329)
+m10_knn_analog ogle gap=3: 69 hafta, 3s
+tamam: ('m10_knn_analog', 'ogle', 3, 328)
+m10_knn_analog aksam gap=3: 69 hafta, 3s
+tamam: ('m10_knn_analog', 'aksam', 3, 329)
+m18_kernel_nw_ratio ogle gap=3: 69 hafta, 3s
+tamam: ('m18_kernel_nw_ratio', 'ogle', 3, 328)
+m18_kernel_nw_ratio aksam gap=3: 69 hafta, 3s
+tamam: ('m18_kernel_nw_ratio', 'aksam', 3, 329)
+m09_two_stage ogle gap=3: 69 hafta, 8s
+tamam: ('m09_two_stage', 'ogle', 3, 328)
+m09_two_stage aksam gap=3: 69 hafta, 7s
+tamam: ('m09_two_stage', 'aksam', 3, 329)
+m04_poisson_glm ogle gap=3: 69 hafta, 5s
+tamam: ('m04_poisson_glm', 'ogle', 3, 328)
+m04_poisson_glm aksam gap=3: 69 hafta, 5s
+tamam: ('m04_poisson_glm', 'aksam', 3, 329)
+m15_svr_rbf_ratio ogle gap=3: 69 hafta, 5s
+tamam: ('m15_svr_rbf_ratio', 'ogle', 3, 328)
+m15_svr_rbf_ratio aksam gap=3: 69 hafta, 5s
+tamam: ('m15_svr_rbf_ratio', 'aksam', 3, 329)
+60 gorev kaldi, n_jobs=1 -> runs/ana
+m05_lgbm_raw ogle gap=3: 69 hafta, 7s
+tamam: ('m05_lgbm_raw', 'ogle', 3, 328)
+m05_lgbm_raw aksam gap=3: 69 hafta, 7s
+tamam: ('m05_lgbm_raw', 'aksam', 3, 329)
+m06_lgbm_ratio ogle gap=3: 69 hafta, 8s
+tamam: ('m06_lgbm_ratio', 'ogle', 3, 328)
+m06_lgbm_ratio aksam gap=3: 69 hafta, 8s
+tamam: ('m06_lgbm_ratio', 'aksam', 3, 329)
+m07_lgbm_poisson ogle gap=3: 69 hafta, 7s
+tamam: ('m07_lgbm_poisson', 'ogle', 3, 328)
+m07_lgbm_poisson aksam gap=3: 69 hafta, 7s
+tamam: ('m07_lgbm_poisson', 'aksam', 3, 329)
+m17_lgbm_quantile_median ogle gap=3: 69 hafta, 10s
+tamam: ('m17_lgbm_quantile_median', 'ogle', 3, 328)
+m17_lgbm_quantile_median aksam gap=3: 69 hafta, 10s
+tamam: ('m17_lgbm_quantile_median', 'aksam', 3, 329)
+m13_lgbm_targetweek_weighted ogle gap=3: 69 hafta, 9s
+tamam: ('m13_lgbm_targetweek_weighted', 'ogle', 3, 328)
+m13_lgbm_targetweek_weighted aksam gap=3: 69 hafta, 8s
+tamam: ('m13_lgbm_targetweek_weighted', 'aksam', 3, 329)
+m08_extratrees_ratio ogle gap=3: 69 hafta, 59s
+tamam: ('m08_extratrees_ratio', 'ogle', 3, 328)
+m08_extratrees_ratio aksam gap=3: 69 hafta, 58s
+tamam: ('m08_extratrees_ratio', 'aksam', 3, 329)
+m11_catboost_ratio ogle gap=3: 69 hafta, 35s
+tamam: ('m11_catboost_ratio', 'ogle', 3, 328)
+m11_catboost_ratio aksam gap=3: 69 hafta, 37s
+tamam: ('m11_catboost_ratio', 'aksam', 3, 329)
+m16_mlp_ensemble_ratio ogle gap=3: 69 hafta, 51s
+tamam: ('m16_mlp_ensemble_ratio', 'ogle', 3, 328)
+m16_mlp_ensemble_ratio aksam gap=3: 69 hafta, 57s
+tamam: ('m16_mlp_ensemble_ratio', 'aksam', 3, 329)
+m12_gaussian_process_ratio ogle gap=3: 69 hafta, 31s
+tamam: ('m12_gaussian_process_ratio', 'ogle', 3, 328)
+m12_gaussian_process_ratio aksam gap=3: 69 hafta, 34s
+tamam: ('m12_gaussian_process_ratio', 'aksam', 3, 329)
+m19_stacking_ts ogle gap=3: 69 hafta, 272s
+tamam: ('m19_stacking_ts', 'ogle', 3, 328)
+m19_stacking_ts aksam gap=3: 69 hafta, 284s
+tamam: ('m19_stacking_ts', 'aksam', 3, 329)
+m02_persistence_dow ogle gap=0: 75 hafta, 1s
+tamam: ('m02_persistence_dow', 'ogle', 0, 356)
+m02_persistence_dow aksam gap=0: 75 hafta, 1s
+tamam: ('m02_persistence_dow', 'aksam', 0, 357)
+m01_analog_seasonal ogle gap=0: 75 hafta, 2s
+tamam: ('m01_analog_seasonal', 'ogle', 0, 356)
+m01_analog_seasonal aksam gap=0: 75 hafta, 2s
+tamam: ('m01_analog_seasonal', 'aksam', 0, 357)
+m20_ets_level_dow ogle gap=0: 75 hafta, 5s
+tamam: ('m20_ets_level_dow', 'ogle', 0, 356)
+m20_ets_level_dow aksam gap=0: 75 hafta, 4s
+tamam: ('m20_ets_level_dow', 'aksam', 0, 357)
+m03_ridge_ratio ogle gap=0: 75 hafta, 5s
+tamam: ('m03_ridge_ratio', 'ogle', 0, 356)
+m03_ridge_ratio aksam gap=0: 75 hafta, 5s
+tamam: ('m03_ridge_ratio', 'aksam', 0, 357)
+m14_ridge_targetweek_weighted ogle gap=0: 75 hafta, 5s
+tamam: ('m14_ridge_targetweek_weighted', 'ogle', 0, 356)
+m14_ridge_targetweek_weighted aksam gap=0: 75 hafta, 6s
+tamam: ('m14_ridge_targetweek_weighted', 'aksam', 0, 357)
+m10_knn_analog ogle gap=0: 75 hafta, 3s
+tamam: ('m10_knn_analog', 'ogle', 0, 356)
+m10_knn_analog aksam gap=0: 75 hafta, 3s
+tamam: ('m10_knn_analog', 'aksam', 0, 357)
+m18_kernel_nw_ratio ogle gap=0: 75 hafta, 3s
+tamam: ('m18_kernel_nw_ratio', 'ogle', 0, 356)
+m18_kernel_nw_ratio aksam gap=0: 75 hafta, 3s
+tamam: ('m18_kernel_nw_ratio', 'aksam', 0, 357)
+m09_two_stage ogle gap=0: 75 hafta, 9s
+tamam: ('m09_two_stage', 'ogle', 0, 356)
+m09_two_stage aksam gap=0: 75 hafta, 8s
+tamam: ('m09_two_stage', 'aksam', 0, 357)
+m04_poisson_glm ogle gap=0: 75 hafta, 5s
+tamam: ('m04_poisson_glm', 'ogle', 0, 356)
+m04_poisson_glm aksam gap=0: 75 hafta, 6s
+tamam: ('m04_poisson_glm', 'aksam', 0, 357)
+m15_svr_rbf_ratio ogle gap=0: 75 hafta, 6s
+tamam: ('m15_svr_rbf_ratio', 'ogle', 0, 356)
+m15_svr_rbf_ratio aksam gap=0: 75 hafta, 6s
+tamam: ('m15_svr_rbf_ratio', 'aksam', 0, 357)
+m05_lgbm_raw ogle gap=0: 75 hafta, 8s
+tamam: ('m05_lgbm_raw', 'ogle', 0, 356)
+m05_lgbm_raw aksam gap=0: 75 hafta, 8s
+tamam: ('m05_lgbm_raw', 'aksam', 0, 357)
+m06_lgbm_ratio ogle gap=0: 75 hafta, 9s
+tamam: ('m06_lgbm_ratio', 'ogle', 0, 356)
+m06_lgbm_ratio aksam gap=0: 75 hafta, 9s
+tamam: ('m06_lgbm_ratio', 'aksam', 0, 357)
+m07_lgbm_poisson ogle gap=0: 75 hafta, 9s
+tamam: ('m07_lgbm_poisson', 'ogle', 0, 356)
+m07_lgbm_poisson aksam gap=0: 75 hafta, 9s
+tamam: ('m07_lgbm_poisson', 'aksam', 0, 357)
+m17_lgbm_quantile_median ogle gap=0: 75 hafta, 12s
+tamam: ('m17_lgbm_quantile_median', 'ogle', 0, 356)
+m17_lgbm_quantile_median aksam gap=0: 75 hafta, 12s
+tamam: ('m17_lgbm_quantile_median', 'aksam', 0, 357)
+m13_lgbm_targetweek_weighted ogle gap=0: 75 hafta, 9s
+tamam: ('m13_lgbm_targetweek_weighted', 'ogle', 0, 356)
+m13_lgbm_targetweek_weighted aksam gap=0: 75 hafta, 9s
+tamam: ('m13_lgbm_targetweek_weighted', 'aksam', 0, 357)
+m08_extratrees_ratio ogle gap=0: 75 hafta, 70s
+tamam: ('m08_extratrees_ratio', 'ogle', 0, 356)
+m08_extratrees_ratio aksam gap=0: 75 hafta, 70s
+tamam: ('m08_extratrees_ratio', 'aksam', 0, 357)
+m11_catboost_ratio ogle gap=0: 75 hafta, 41s
+tamam: ('m11_catboost_ratio', 'ogle', 0, 356)
+m11_catboost_ratio aksam gap=0: 75 hafta, 43s
+tamam: ('m11_catboost_ratio', 'aksam', 0, 357)
+m16_mlp_ensemble_ratio ogle gap=0: 75 hafta, 61s
+tamam: ('m16_mlp_ensemble_ratio', 'ogle', 0, 356)
+m16_mlp_ensemble_ratio aksam gap=0: 75 hafta, 65s
+tamam: ('m16_mlp_ensemble_ratio', 'aksam', 0, 357)
+m12_gaussian_process_ratio ogle gap=0: 75 hafta, 35s
+tamam: ('m12_gaussian_process_ratio', 'ogle', 0, 356)
+m12_gaussian_process_ratio aksam gap=0: 75 hafta, 42s
+tamam: ('m12_gaussian_process_ratio', 'aksam', 0, 357)
+m19_stacking_ts ogle gap=0: 75 hafta, 334s
+tamam: ('m19_stacking_ts', 'ogle', 0, 356)
+m19_stacking_ts aksam gap=0: 75 hafta, 339s
+tamam: ('m19_stacking_ts', 'aksam', 0, 357)
+bitti: 2312 sn. Rapor: runs/ana/report.md

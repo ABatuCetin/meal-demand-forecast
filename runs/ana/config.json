@@ -1,0 +1,14 @@
+{
+ "zaman": "2026-12-03T01:44:21",
+ "commit": "4fa1a8c",
+ "n_model": 20,
+ "models": "ens_invmse_trailing,ens_mean,ens_top3_trailing,m01_analog_seasonal,m02_persistence_dow,m03_ridge_ratio,m04_poisson_glm,m05_lgbm_raw,m06_lgbm_ratio,m07_lgbm_poisson,m08_extratrees_ratio,m09_two_stage,m10_knn_analog,m11_catboost_ratio,m12_gaussian_process_ratio,m13_lgbm_targetweek_weighted,m14_ridge_targetweek_weighted,m15_svr_rbf_ratio,m16_mlp_ensemble_ratio,m17_lgbm_quantile_median,m18_kernel_nw_ratio,m19_stacking_ts,m20_ets_level_dow",
+ "targets": "ogle,aksam",
+ "gap_weeks": "3,0",
+ "first_test": "2024-02-26",
+ "max_folds": null,
+ "n_jobs": 1,
+ "sure_sn": 2312,
+ "python": "3.12.3",
+ "host": "ubuntu-8gb-fsn1-2"
+}
